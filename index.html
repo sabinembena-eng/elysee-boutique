@@ -2,368 +2,394 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ELYSEE : boutique de beauté, santé, gourmandises et cadeaux personnalisés au Cameroun.">
-  <title>ELYSEE | Boutique & Partenariats</title>
-  <style>
-    :root {
-      --black: #11100e;
-      --gold: #d4af37;
-      --cream: #f8f4e9;
-      --white: #fff;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ELYSEE, boutique de beauté, santé, fast-food et cadeaux personnalisés au Cameroun.">
+<title>ELYSEE | Boutique & Partenariats</title>
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: var(--cream);
-      color: #24211b;
-      line-height: 1.6;
-    }
-
-    header {
-      background: var(--black);
-      color: var(--white);
-      padding: 18px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    .logo {
-      color: var(--gold);
-      font-size: 30px;
-      font-weight: bold;
-      letter-spacing: 5px;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    nav a:hover { color: var(--gold); }
-
-    .hero {
-      min-height: 420px;
-      background: linear-gradient(120deg, #11100e, #38301c);
-      color: white;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 70px 20px;
-    }
-
-    .hero h1 {
-      color: var(--gold);
-      font-size: clamp(38px, 7vw, 65px);
-      letter-spacing: 8px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: 18px auto 25px;
-      font-size: 18px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: var(--gold);
-      color: #17140d;
-      padding: 12px 23px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: bold;
-      margin: 5px;
-    }
-
-    .btn:hover { background: #f0d36b; }
-
-    section { padding: 65px 7%; }
-
-    .section-title {
-      text-align: center;
-      color: #9b791d;
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .section-intro {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 30px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-      margin-top: 30px;
-    }
-
-    .card {
-      background: white;
-      border-radius: 8px;
-      padding: 25px;
-      text-align: center;
-      box-shadow: 0 3px 14px #00000012;
-      border: 1px solid #eee4c9;
-    }
-
-    .card h3 {
-      color: #9b791d;
-      margin-bottom: 10px;
-    }
-
-    .placeholder {
-      height: 150px;
-      background: #eee8d9;
-      color: #746b57;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      border-radius: 6px;
-      margin-bottom: 18px;
-      font-size: 14px;
-    }
-
-    .dark-section {
-      background: var(--black);
-      color: white;
-    }
-
-    .dark-section .section-title { color: var(--gold); }
-
-    .payment-number {
-      font-size: 25px;
-      font-weight: bold;
-      color: var(--gold);
-      margin: 15px 0;
-      letter-spacing: 1px;
-    }
-
-    .contact {
-      text-align: center;
-      background: #eee7d5;
-    }
-
-    footer {
-      background: var(--black);
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-    }
-
-    footer span { color: var(--gold); }
-
-    .whatsapp-float {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      background: #25D366;
-      color: white;
-      padding: 14px 18px;
-      border-radius: 30px;
-      text-decoration: none;
-      font-weight: bold;
-      box-shadow: 0 3px 12px #0004;
-      z-index: 10;
-    }
-
-    @media (max-width: 600px) {
-      header { justify-content: center; }
-      nav { justify-content: center; }
-      .hero { min-height: 350px; }
-      section { padding: 48px 5%; }
-    }
-  </style>
+<style>
+:root {
+  --black:#11100e;
+  --gold:#d4af37;
+  --cream:#f8f4e9;
+  --white:#fff;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:#24211b;
+  line-height:1.6;
+}
+header {
+  background:var(--black);
+  color:white;
+  padding:18px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo {
+  color:var(--gold);
+  font-size:30px;
+  font-weight:bold;
+  letter-spacing:5px;
+}
+nav {display:flex;flex-wrap:wrap;gap:15px}
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover {color:var(--gold)}
+.hero {
+  min-height:420px;
+  background:linear-gradient(120deg,#11100e,#38301c);
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:70px 20px;
+}
+.hero h1 {
+  color:var(--gold);
+  font-size:clamp(38px,7vw,65px);
+  letter-spacing:8px;
+}
+.hero p {max-width:650px;margin:18px auto 25px}
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:#17140d;
+  padding:11px 22px;
+  border-radius:4px;
+  text-decoration:none;
+  font-weight:bold;
+  margin:5px;
+}
+.btn:hover {background:#f0d36b}
+section {padding:60px 7%}
+.section-title {
+  text-align:center;
+  color:#9b791d;
+  font-size:30px;
+  margin-bottom:12px;
+}
+.section-intro {
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 25px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+  margin-top:30px;
+}
+.card {
+  background:white;
+  border-radius:8px;
+  padding:18px;
+  text-align:center;
+  box-shadow:0 3px 14px #00000012;
+  border:1px solid #eee4c9;
+}
+.card h3 {color:#9b791d;margin:12px 0 7px}
+.product-image {
+  width:100%;
+  height:210px;
+  object-fit:contain;
+  background:#f5f1e8;
+  border-radius:6px;
+  padding:8px;
+}
+.dark-section {
+  background:var(--black);
+  color:white;
+}
+.dark-section .section-title {color:var(--gold)}
+.dark-section .card {color:#24211b}
+.payment-number {
+  font-size:25px;
+  font-weight:bold;
+  color:var(--gold);
+  margin:15px 0;
+}
+.contact {
+  text-align:center;
+  background:#eee7d5;
+}
+footer {
+  background:var(--black);
+  color:white;
+  text-align:center;
+  padding:25px 15px;
+}
+footer span {color:var(--gold)}
+.whatsapp-float {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  padding:14px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  z-index:10;
+}
+@media(max-width:600px) {
+  header {justify-content:center}
+  nav {justify-content:center}
+  section {padding:45px 5%}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">ELYSEE</div>
-    <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#beaute">Beauté</a>
-      <a href="#sante">Santé</a>
-      <a href="#gourmandises">Gourmandises</a>
-      <a href="#paiement">Paiement</a>
-      <a href="#partenariats">Partenariats</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<header>
+  <div class="logo">ELYSEE</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#beaute">Beauté</a>
+    <a href="#sante">Santé</a>
+    <a href="#accessoires">Accessoires</a>
+    <a href="#fastfood">Fast-food</a>
+    <a href="#cadeaux">Cadeaux</a>
+    <a href="#paiement">Paiement</a>
+    <a href="#partenariats">Partenariats</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero" id="accueil">
-      <h1>ELYSEE</h1>
-      <p>Le plaisir de choisir, la joie d'offrir. Découvrez notre univers de beauté, de bien-être et de gourmandises.</p>
-      <a class="btn" href="#boutique">Découvrir la boutique</a>
-      <a class="btn" href="#partenariats">Devenir partenaire</a>
-    </section>
+<main>
 
-    <section id="boutique">
-      <h2 class="section-title">Bienvenue chez ELYSEE</h2>
-      <p class="section-intro">
-        Une boutique qui rassemble plusieurs univers pour vous faire plaisir
-        et faire plaisir à ceux que vous aimez.
-      </p>
-    </section>
+<section class="hero" id="accueil">
+  <h1>ELYSEE</h1>
+  <p>Le plaisir de choisir, la joie d'offrir. Découvrez notre univers de beauté, de bien-être, de gourmandises et de cadeaux.</p>
+  <a class="btn" href="#boutique">Découvrir la boutique</a>
+  <a class="btn" href="#partenariats">Devenir partenaire</a>
+</section>
 
-    <section id="beaute">
-      <h2 class="section-title">Beauté</h2>
-      <p class="section-intro">Découvrez notre sélection de produits de beauté et de soins.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Soins du corps</h3>
-          <p>Des produits pour prendre soin de vous.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Accessoires beauté</h3>
-          <p>Des accessoires pour votre routine beauté.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Parfums et gloss</h3>
-          <p>De petites attentions pour vous faire plaisir.</p>
-        </article>
-      </div>
-    </section>
+<section id="boutique">
+  <h2 class="section-title">Bienvenue chez ELYSEE</h2>
+  <p class="section-intro">
+    Une boutique qui rassemble plusieurs univers pour vous faire plaisir
+    et faire plaisir à ceux que vous aimez.
+  </p>
+</section>
 
-    <section id="sante" class="dark-section">
-      <h2 class="section-title">Santé et bien-être</h2>
-      <p class="section-intro">Retrouvez une sélection de produits Longrich et d'articles de bien-être.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Hygiène</h3>
-          <p>Savon noir, dentifrice, brosse à dents et serviettes hygiéniques.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Soins</h3>
-          <p>Crème pour les mains, huiles et autres produits de soin.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image du produit à ajouter</div>
-          <h3>Bien-être</h3>
-          <p>Anti-transpirant et Multi Action Floral Water.</p>
-        </article>
-      </div>
-    </section>
+<!-- BEAUTÉ -->
+<section id="beaute">
+  <h2 class="section-title">Beauté</h2>
+  <p class="section-intro">Nos produits de beauté et de soins.</p>
 
-    <section id="gourmandises">
-      <h2 class="section-title">Gourmandises et cadeaux</h2>
-      <p class="section-intro">
-        Des douceurs et des surprises préparées avec attention.
-        Nos box surprises personnalisées sont réalisées selon le budget du client.
-      </p>
-      <div class="grid">
-        <article class="card">
-          <div class="placeholder">Image à ajouter</div>
-          <h3>Box gourmandes</h3>
-          <p>Biscuits, chocolats et petites douceurs.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image à ajouter</div>
-          <h3>Box surprises</h3>
-          <p>Des cadeaux personnalisés selon votre budget.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image à ajouter</div>
-          <h3>Box fast-food</h3>
-          <p>Nems, pili-pili et viande à l'intérieur.</p>
-        </article>
-        <article class="card">
-          <div class="placeholder">Image à ajouter</div>
-          <h3>Jus et pâtisseries</h3>
-          <p>Des gourmandises pour vos envies et occasions.</p>
-        </article>
-      </div>
-    </section>
+  <div class="grid">
 
-    <section id="paiement" class="dark-section">
-      <h2 class="section-title">Paiement Orange Money</h2>
-      <p class="section-intro">
-        Pour régler votre commande, contactez-nous sur WhatsApp afin de confirmer
-        la disponibilité des produits et de recevoir les instructions de paiement.
-      </p>
-      <div class="card">
-        <h3>Orange Money</h3>
-        <p>Numéro de paiement :</p>
-        <div class="payment-number">+237 697 962 210</div>
-        <p>Nom du bénéficiaire : ELYSEE</p>
-        <p>Veuillez confirmer votre commande avec nous avant tout transfert.</p>
-        <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20confirmer%20ma%20commande%20et%20recevoir%20les%20instructions%20de%20paiement.">
-          Confirmer sur WhatsApp
-        </a>
-      </div>
-    </section>
+    <article class="card">
+      <img class="product-image" src="images/Série%20Longrich%20(1).jfif" alt="Savon noir Longrich">
+      <h3>Savon noir Longrich</h3>
+      <p>Produit de soin et d'hygiène.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20savon%20noir%20Longrich.">Commander</a>
+    </article>
 
-    <section id="partenariats">
-      <h2 class="section-title">Partenariats</h2>
-      <p class="section-intro">
-        ELYSEE est ouvert aux collaborations et aux belles opportunités.
-        Construisons ensemble des projets intéressants.
-      </p>
-      <div class="grid">
-        <article class="card">
-          <h3>Marques</h3>
-          <p>Vous représentez une marque et souhaitez collaborer avec ELYSEE ? Parlons-en.</p>
-        </article>
-        <article class="card">
-          <h3>Créateurs de contenu</h3>
-          <p>Vous créez du contenu et souhaitez réaliser une collaboration ? Contactez-nous.</p>
-        </article>
-        <article class="card">
-          <h3>Partenariats commerciaux</h3>
-          <p>Vous avez une proposition commerciale ? Nous sommes à votre écoute.</p>
-        </article>
-      </div>
-      <div style="text-align:center; margin-top:30px;">
-        <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20devenir%20partenaire.">
-          Devenir partenaire
-        </a>
-      </div>
-    </section>
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger%20(2).jfif" alt="Antitranspirant Longrich">
+      <h3>Antitranspirant Longrich</h3>
+      <p>Produit de soin et d'hygiène.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20l'antitranspirant%20Longrich.">Commander</a>
+    </article>
 
-    <section id="contact" class="contact">
-      <h2 class="section-title">Contactez ELYSEE</h2>
-      <p>Une question, une commande ou une proposition ? Écrivez-nous directement.</p>
-      <p class="payment-number">+237 697 962 210</p>
-      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations.">
-        Nous contacter sur WhatsApp
-      </a>
-    </section>
-  </main>
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger%20(4).jfif" alt="Crème pour les mains Longrich">
+      <h3>Crème pour les mains Longrich</h3>
+      <p>Crème pour les mains.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20la%20cr%C3%A8me%20pour%20les%20mains.">Commander</a>
+    </article>
 
-  <footer>
-    <p>© 2026 <span>ELYSEE</span> - Tous droits réservés.</p>
-    <p>Beauté · Bien-être · Gourmandises</p>
-  </footer>
+  </div>
+</section>
 
-  <a class="whatsapp-float"
-     href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations."
-     target="_blank" rel="noopener noreferrer">
-    WhatsApp
+<!-- SANTÉ -->
+<section id="sante" class="dark-section">
+  <h2 class="section-title">Santé et bien-être</h2>
+  <p class="section-intro">Retrouvez nos produits Longrich et nos articles d'hygiène.</p>
+
+  <div class="grid">
+
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger%20(3).jfif" alt="Dentifrice Longrich">
+      <h3>Dentifrice Longrich</h3>
+      <p>Hygiène bucco-dentaire.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20dentifrice%20Longrich.">Commander</a>
+    </article>
+
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger%20(5).jfif" alt="Spray buccal Longrich">
+      <h3>Spray buccal Longrich</h3>
+      <p>Produit Longrich disponible en stock.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20spray%20buccal.">Commander</a>
+    </article>
+
+    <article class="card">
+      <img class="product-image" src="images/Superbklean%20night%20use%20pads.jfif" alt="Serviettes hygiéniques">
+      <h3>Superbklean Night</h3>
+      <p>Serviettes hygiéniques Longrich.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20les%20serviettes%20hygi%C3%A9niques.">Commander</a>
+    </article>
+
+    <article class="card">
+      <img class="product-image" src="images/Longrich%20series.jfif" alt="Mosquito Repellent Longrich">
+      <h3>Mosquito Repellent Longrich</h3>
+      <p>Produit répulsif anti-moustiques.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20Mosquito%20Repellent.">Commander</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ACCESSOIRES -->
+<section id="accessoires">
+  <h2 class="section-title">Accessoires</h2>
+  <p class="section-intro">Découvrez nos accessoires.</p>
+
+  <div class="grid">
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger%20(1).jfif" alt="Gobelet Longrich">
+      <h3>Gobelet Longrich</h3>
+      <p>Accessoire Longrich.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20gobelet%20Longrich.">Commander</a>
+    </article>
+  </div>
+</section>
+
+<!-- FAST FOOD -->
+<section id="fastfood" class="dark-section">
+  <h2 class="section-title">Fast-food</h2>
+  <p class="section-intro">Des gourmandises pour vos envies et vos moments de partage.</p>
+
+  <div class="grid">
+
+    <article class="card">
+      <img class="product-image" src="images/Instagram.jfif" alt="Nems et pili-pili">
+      <h3>Nems et pili-pili</h3>
+      <p>Une gourmandise à découvrir.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20nems%20et%20pili-pili.">Commander</a>
+    </article>
+
+    <article class="card">
+      <img class="product-image" src="images/Mode%20de%20vie%20🧠🎬🏋️‍♀️🌱.jfif" alt="Pili-pili">
+      <h3>Pili-pili</h3>
+      <p>Une autre présentation de nos pili-pili.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pili-pili.">Commander</a>
+    </article>
+
+    <article class="card">
+      <img class="product-image" src="images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pastels au poulet">
+      <h3>Pastels au poulet</h3>
+      <p>De délicieux pastels au poulet.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pastels%20au%20poulet.">Commander</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- CADEAUX -->
+<section id="cadeaux">
+  <h2 class="section-title">Cadeaux et box surprises</h2>
+  <p class="section-intro">
+    Des surprises préparées avec attention. Nos box surprises personnalisées
+    sont réalisées en fonction du budget du client.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <img class="product-image" src="images/t%C3%A9l%C3%A9charger.jfif" alt="Box surprises ELYSEE">
+      <h3>Box surprises personnalisées</h3>
+      <p>Une box conçue selon vos envies et votre budget.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20une%20box%20surprise%20personnalis%C3%A9e%20selon%20mon%20budget.">Personnaliser ma box</a>
+    </article>
+  </div>
+</section>
+
+<!-- PAIEMENT -->
+<section id="paiement" class="dark-section">
+  <h2 class="section-title">Paiement Orange Money</h2>
+  <p class="section-intro">
+    Contactez-nous sur WhatsApp pour confirmer votre commande et recevoir
+    les instructions de paiement.
+  </p>
+
+  <div class="card">
+    <h3>Orange Money</h3>
+    <p>Numéro de paiement :</p>
+    <div class="payment-number">+237 697 962 210</div>
+    <p>Nom du bénéficiaire : ELYSEE</p>
+    <p>Veuillez confirmer votre commande avec nous avant tout transfert.</p>
+    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20confirmer%20ma%20commande%20et%20recevoir%20les%20instructions%20de%20paiement.">
+      Confirmer sur WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- PARTENARIATS -->
+<section id="partenariats">
+  <h2 class="section-title">Partenariats</h2>
+  <p class="section-intro">
+    ELYSEE est ouvert aux collaborations et aux belles opportunités.
+    Construisons ensemble des projets intéressants.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <h3>Marques</h3>
+      <p>Vous représentez une marque et souhaitez collaborer avec ELYSEE ? Parlons-en.</p>
+    </article>
+    <article class="card">
+      <h3>Créateurs de contenu</h3>
+      <p>Vous souhaitez réaliser une collaboration ? Contactez-nous.</p>
+    </article>
+    <article class="card">
+      <h3>Partenariats commerciaux</h3>
+      <p>Vous avez une proposition commerciale ? Nous sommes à votre écoute.</p>
+    </article>
+  </div>
+
+  <div style="text-align:center;margin-top:30px">
+    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20devenir%20partenaire.">
+      Devenir partenaire
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contactez ELYSEE</h2>
+  <p>Une question, une commande ou une proposition ? Écrivez-nous directement.</p>
+  <p class="payment-number">+237 697 962 210</p>
+  <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations.">
+    Nous contacter sur WhatsApp
   </a>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 <span>ELYSEE</span> - Tous droits réservés.</p>
+  <p>Beauté · Santé · Fast-food · Cadeaux</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations."
+   target="_blank" rel="noopener noreferrer">
+  WhatsApp
+</a>
 
 </body>
 </html>
