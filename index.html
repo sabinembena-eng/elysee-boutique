@@ -1,10 +1,10 @@
-
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ELYSEE, boutique de beauté, santé, fast-food et cadeaux personnalisés au Cameroun.">
+<meta name="description" content="ELYSEE : boutique de beauté, santé, fast-food, jus de fruits et cadeaux personnalisés au Cameroun.">
 <title>ELYSEE | Boutique & Partenariats</title>
 
 <style>
@@ -71,6 +71,8 @@ nav a:hover {color:var(--gold)}
   text-decoration:none;
   font-weight:bold;
   margin:5px;
+  border:none;
+  cursor:pointer;
 }
 .btn:hover {background:#f0d36b}
 section {padding:60px 7%}
@@ -143,6 +145,17 @@ footer span {color:var(--gold)}
   font-weight:bold;
   z-index:10;
 }
+.request-form {
+  margin-top:18px;
+}
+.request-form input {
+  width:100%;
+  padding:13px;
+  border:1px solid #d4af37;
+  border-radius:5px;
+  margin:10px 0;
+  font-size:15px;
+}
 @media(max-width:600px) {
   header {justify-content:center}
   nav {justify-content:center}
@@ -193,21 +206,21 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/Série%20Longrich%20(1).jfif" alt="Savon noir Longrich">
+      <img class="product-image" src="Images/longrich%20serie%201.jfif" alt="Savon noir Longrich" loading="lazy">
       <h3>Savon noir Longrich</h3>
       <p>Produit de soin et d'hygiène.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20savon%20noir%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(2).jfif" alt="Antitranspirant Longrich">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(2).jfif" alt="Antitranspirant Longrich" loading="lazy">
       <h3>Antitranspirant Longrich</h3>
       <p>Produit de soin et d'hygiène.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20l'antitranspirant%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(4).jfif" alt="Crème pour les mains Longrich">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(4).jfif" alt="Crème pour les mains Longrich" loading="lazy">
       <h3>Crème pour les mains Longrich</h3>
       <p>Crème pour les mains.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20la%20cr%C3%A8me%20pour%20les%20mains.">Commander</a>
@@ -216,7 +229,7 @@ footer span {color:var(--gold)}
   </div>
 </section>
 
-<!-- SANTÉ -->
+<!-- SANTÉ ET BIEN-ÊTRE -->
 <section id="sante" class="dark-section">
   <h2 class="section-title">Santé et bien-être</h2>
   <p class="section-intro">Retrouvez nos produits Longrich et nos articles d'hygiène.</p>
@@ -224,31 +237,42 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(3).jfif" alt="Dentifrice Longrich">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(3).jfif" alt="Dentifrice Longrich" loading="lazy">
       <h3>Dentifrice Longrich</h3>
       <p>Hygiène bucco-dentaire.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20dentifrice%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(5).jfif" alt="Spray buccal Longrich">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(5).jfif" alt="Spray buccal Longrich" loading="lazy">
       <h3>Spray buccal Longrich</h3>
       <p>Produit Longrich disponible en stock.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20spray%20buccal.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/Superbklean%20night%20use%20pads.jfif" alt="Serviettes hygiéniques">
+      <img class="product-image" src="Images/Superbklean%20night%20use%20pads.jfif" alt="Serviettes hygiéniques" loading="lazy">
       <h3>Superbklean Night</h3>
       <p>Serviettes hygiéniques Longrich.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20les%20serviettes%20hygi%C3%A9niques.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/Longrich%20series.jfif" alt="Mosquito Repellent Longrich">
+      <img class="product-image" src="Images/Longrich%20series.jfif" alt="Mosquito Repellent Longrich" loading="lazy">
       <h3>Mosquito Repellent Longrich</h3>
       <p>Produit répulsif anti-moustiques.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20Mosquito%20Repellent.">Commander</a>
+    </article>
+
+    <!-- AUTRES PRODUITS LONGRICH -->
+    <article class="card">
+      <h3>Autres produits Longrich disponibles</h3>
+      <p>Vous recherchez un autre produit Longrich qui n'est pas présenté dans notre boutique ?</p>
+      <form class="request-form" onsubmit="envoyerDemandeLongrich(event)">
+        <label for="produit-longrich"><strong>Quel produit aimeriez-vous commander ?</strong></label>
+        <input type="text" id="produit-longrich" placeholder="Écrivez le nom du produit souhaité" required>
+        <button type="submit" class="btn">Envoyer ma demande</button>
+      </form>
     </article>
 
   </div>
@@ -261,7 +285,7 @@ footer span {color:var(--gold)}
 
   <div class="grid">
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(1).jfif" alt="Gobelet Longrich">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(1).jfif" alt="Gobelet Longrich" loading="lazy">
       <h3>Gobelet Longrich</h3>
       <p>Accessoire Longrich.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20gobelet%20Longrich.">Commander</a>
@@ -277,21 +301,21 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/Instagram.jfif" alt="Nems et pili-pili">
+      <img class="product-image" src="Images/Instagram.jfif" alt="Nems et pili-pili" loading="lazy">
       <h3>Nems et pili-pili</h3>
       <p>Une gourmandise à découvrir.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20nems%20et%20pili-pili.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/Mode%20de%20vie%20🧠🎬🏋️‍♀️🌱.jfif" alt="Pili-pili">
+      <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pili-pili" loading="lazy">
       <h3>Pili-pili</h3>
-      <p>Une autre présentation de nos pili-pili.</p>
+      <p>Une gourmandise à découvrir.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pili-pili.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pastels au poulet">
+      <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pastels au poulet" loading="lazy">
       <h3>Pastels au poulet</h3>
       <p>De délicieux pastels au poulet.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pastels%20au%20poulet.">Commander</a>
@@ -309,12 +333,22 @@ footer span {color:var(--gold)}
   </p>
 
   <div class="grid">
+
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger.jfif" alt="Box surprises ELYSEE">
+      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger.jfif" alt="Box surprises ELYSEE" loading="lazy">
       <h3>Box surprises personnalisées</h3>
       <p>Une box conçue selon vos envies et votre budget.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20une%20box%20surprise%20personnalis%C3%A9e%20selon%20mon%20budget.">Personnaliser ma box</a>
     </article>
+
+    <!-- JUS DE FRUITS -->
+    <article class="card">
+      <img class="product-image" src="Images/lifestyle.jfif" alt="Jus de fruits" loading="lazy">
+      <h3>Jus de fruits naturels</h3>
+      <p>Découvrez nos jus de fruits, disponibles individuellement.</p>
+      <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20jus%20de%20fruits.">Commander</a>
+    </article>
+
   </div>
 </section>
 
@@ -362,34 +396,4 @@ footer span {color:var(--gold)}
   </div>
 
   <div style="text-align:center;margin-top:30px">
-    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20devenir%20partenaire.">
-      Devenir partenaire
-    </a>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <h2 class="section-title">Contactez ELYSEE</h2>
-  <p>Une question, une commande ou une proposition ? Écrivez-nous directement.</p>
-  <p class="payment-number">+237 697 962 210</p>
-  <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations.">
-    Nous contacter sur WhatsApp
-  </a>
-</section>
-
-</main>
-
-<footer>
-  <p>© 2026 <span>ELYSEE</span> - Tous droits réservés.</p>
-  <p>Beauté · Santé · Fast-food · Cadeaux</p>
-</footer>
-
-<a class="whatsapp-float"
-   href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations."
-   target="_blank" rel="noopener noreferrer">
-  WhatsApp
-</a>
-
-</body>
-</html>
+    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20
