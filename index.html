@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -14,14 +14,17 @@
   --cream:#f8f4e9;
   --white:#fff;
 }
+
 * {box-sizing:border-box;margin:0;padding:0}
 html {scroll-behavior:smooth}
+
 body {
   font-family:Arial,sans-serif;
   background:var(--cream);
   color:#24211b;
   line-height:1.6;
 }
+
 header {
   background:var(--black);
   color:white;
@@ -32,19 +35,24 @@ header {
   flex-wrap:wrap;
   gap:15px;
 }
+
 .logo {
   color:var(--gold);
   font-size:30px;
   font-weight:bold;
   letter-spacing:5px;
 }
+
 nav {display:flex;flex-wrap:wrap;gap:15px}
+
 nav a {
   color:white;
   text-decoration:none;
   font-size:14px;
 }
+
 nav a:hover {color:var(--gold)}
+
 .hero {
   min-height:420px;
   background:linear-gradient(120deg,#11100e,#38301c);
@@ -56,12 +64,15 @@ nav a:hover {color:var(--gold)}
   text-align:center;
   padding:70px 20px;
 }
+
 .hero h1 {
   color:var(--gold);
   font-size:clamp(38px,7vw,65px);
   letter-spacing:8px;
 }
+
 .hero p {max-width:650px;margin:18px auto 25px}
+
 .btn {
   display:inline-block;
   background:var(--gold);
@@ -74,25 +85,31 @@ nav a:hover {color:var(--gold)}
   border:none;
   cursor:pointer;
 }
+
 .btn:hover {background:#f0d36b}
+
 section {padding:60px 7%}
+
 .section-title {
   text-align:center;
   color:#9b791d;
   font-size:30px;
   margin-bottom:12px;
 }
+
 .section-intro {
   text-align:center;
   max-width:700px;
   margin:0 auto 25px;
 }
+
 .grid {
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
   gap:22px;
   margin-top:30px;
 }
+
 .card {
   background:white;
   border-radius:8px;
@@ -101,38 +118,84 @@ section {padding:60px 7%}
   box-shadow:0 3px 14px #00000012;
   border:1px solid #eee4c9;
 }
+
 .card h3 {color:#9b791d;margin:12px 0 7px}
-.product-image {
+
+/* CONTENEUR DES IMAGES AVEC FOND FLOU */
+.product-image-wrap {
+  position:relative;
   width:100%;
   height:210px;
-  object-fit:contain;
-  background:#f5f1e8;
+  overflow:hidden;
+  isolation:isolate;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   border-radius:6px;
-  padding:8px;
+  background:#f5f1e8;
 }
+
+.product-image-wrap::before {
+  content:"";
+  position:absolute;
+  inset:-12px;
+  background-image:var(--product-bg);
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  filter:blur(12px);
+  opacity:.45;
+  transform:scale(1.08);
+  z-index:-1;
+}
+
+/* IMAGE PRINCIPALE NETTE */
+.product-image {
+  position:relative;
+  z-index:1;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  padding:8px;
+  background:transparent;
+  border-radius:6px;
+}
+
+/* CASE DU GOBELET LONGRICH */
+#accessoires .grid {
+  grid-template-columns:minmax(220px,280px);
+  justify-content:center;
+}
+
 .dark-section {
   background:var(--black);
   color:white;
 }
+
 .dark-section .section-title {color:var(--gold)}
 .dark-section .card {color:#24211b}
+
 .payment-number {
   font-size:25px;
   font-weight:bold;
   color:var(--gold);
   margin:15px 0;
 }
+
 .contact {
   text-align:center;
   background:#eee7d5;
 }
+
 footer {
   background:var(--black);
   color:white;
   text-align:center;
   padding:25px 15px;
 }
+
 footer span {color:var(--gold)}
+
 .whatsapp-float {
   position:fixed;
   right:20px;
@@ -145,9 +208,9 @@ footer span {color:var(--gold)}
   font-weight:bold;
   z-index:10;
 }
-.request-form {
-  margin-top:18px;
-}
+
+.request-form {margin-top:18px}
+
 .request-form input {
   width:100%;
   padding:13px;
@@ -156,6 +219,7 @@ footer span {color:var(--gold)}
   margin:10px 0;
   font-size:15px;
 }
+
 @media(max-width:600px) {
   header {justify-content:center}
   nav {justify-content:center}
@@ -206,21 +270,27 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/Longrich%20series%20(1).jfif" alt="Savon noir Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/Longrich%20series%20(1).jfif')">
+        <img class="product-image" src="Images/Longrich%20series%20(1).jfif" alt="Savon noir Longrich" loading="lazy">
+      </div>
       <h3>Savon noir Longrich</h3>
       <p>Produit de soin et d'hygiène.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20savon%20noir%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(2).jfif" alt="Antitranspirant Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger%20(2).jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(2).jfif" alt="Antitranspirant Longrich" loading="lazy">
+      </div>
       <h3>Antitranspirant Longrich</h3>
       <p>Produit de soin et d'hygiène.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20l'antitranspirant%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(4).jfif" alt="Crème pour les mains Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger%20(4).jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(4).jfif" alt="Crème pour les mains Longrich" loading="lazy">
+      </div>
       <h3>Crème pour les mains Longrich</h3>
       <p>Crème pour les mains.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20la%20cr%C3%A8me%20pour%20les%20mains.">Commander</a>
@@ -237,28 +307,36 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(3).jfif" alt="Dentifrice Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger%20(3).jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(3).jfif" alt="Dentifrice Longrich" loading="lazy">
+      </div>
       <h3>Dentifrice Longrich</h3>
       <p>Hygiène bucco-dentaire.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20dentifrice%20Longrich.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(5).jfif" alt="Spray buccal Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger%20(5).jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(5).jfif" alt="Spray buccal Longrich" loading="lazy">
+      </div>
       <h3>Spray buccal Longrich</h3>
       <p>Produit Longrich disponible en stock.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20spray%20buccal.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/Superbklean%20night%20use%20pads.jfif" alt="Serviettes hygiéniques" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/Superbklean%20night%20use%20pads.jfif')">
+        <img class="product-image" src="Images/Superbklean%20night%20use%20pads.jfif" alt="Serviettes hygiéniques" loading="lazy">
+      </div>
       <h3>Superbklean Night</h3>
       <p>Serviettes hygiéniques Longrich.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20les%20serviettes%20hygi%C3%A9niques.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/Longrich%20series.jfif" alt="Mosquito Repellent Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/Longrich%20series.jfif')">
+        <img class="product-image" src="Images/Longrich%20series.jfif" alt="Mosquito Repellent Longrich" loading="lazy">
+      </div>
       <h3>Mosquito Repellent Longrich</h3>
       <p>Produit répulsif anti-moustiques.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20Mosquito%20Repellent.">Commander</a>
@@ -285,7 +363,9 @@ footer span {color:var(--gold)}
 
   <div class="grid">
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(1).jfif" alt="Gobelet Longrich" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger%20(1).jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger%20(1).jfif" alt="Gobelet Longrich" loading="lazy">
+      </div>
       <h3>Gobelet Longrich</h3>
       <p>Accessoire Longrich.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20le%20gobelet%20Longrich.">Commander</a>
@@ -301,21 +381,27 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/Instagram.jfif" alt="Nems et pili-pili" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/Instagram.jfif')">
+        <img class="product-image" src="Images/Instagram.jfif" alt="Nems et pili-pili" loading="lazy">
+      </div>
       <h3>Nems et pili-pili</h3>
       <p>Une gourmandise à découvrir.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20nems%20et%20pili-pili.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pili-pili" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/recette%20simple%20de%20pastel%20au%20poulet.jfif')">
+        <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pili-pili" loading="lazy">
+      </div>
       <h3>Pili-pili</h3>
       <p>Une gourmandise à découvrir.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pili-pili.">Commander</a>
     </article>
 
     <article class="card">
-      <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pastels au poulet" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/recette%20simple%20de%20pastel%20au%20poulet.jfif')">
+        <img class="product-image" src="Images/recette%20simple%20de%20pastel%20au%20poulet.jfif" alt="Pastels au poulet" loading="lazy">
+      </div>
       <h3>Pastels au poulet</h3>
       <p>De délicieux pastels au poulet.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20pastels%20au%20poulet.">Commander</a>
@@ -335,7 +421,9 @@ footer span {color:var(--gold)}
   <div class="grid">
 
     <article class="card">
-      <img class="product-image" src="Images/t%C3%A9l%C3%A9charger.jfif" alt="Box surprises ELYSEE" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/t%C3%A9l%C3%A9charger.jfif')">
+        <img class="product-image" src="Images/t%C3%A9l%C3%A9charger.jfif" alt="Box surprises ELYSEE" loading="lazy">
+      </div>
       <h3>Box surprises personnalisées</h3>
       <p>Une box conçue selon vos envies et votre budget.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20une%20box%20surprise%20personnalis%C3%A9e%20selon%20mon%20budget.">Personnaliser ma box</a>
@@ -343,7 +431,9 @@ footer span {color:var(--gold)}
 
     <!-- JUS DE FRUITS -->
     <article class="card">
-      <img class="product-image" src="Images/jus-de-fruits.jfif" alt="Jus de fruits" loading="lazy">
+      <div class="product-image-wrap" style="--product-bg:url('Images/jus-de-fruits.jfif')">
+        <img class="product-image" src="Images/jus-de-fruits.jfif" alt="Jus de fruits" loading="lazy">
+      </div>
       <h3>Jus de fruits naturels</h3>
       <p>Découvrez nos jus de fruits, disponibles individuellement.</p>
       <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20commander%20des%20jus%20de%20fruits.">Commander</a>
@@ -385,10 +475,12 @@ footer span {color:var(--gold)}
       <h3>Marques</h3>
       <p>Vous représentez une marque et souhaitez collaborer avec ELYSEE ? Parlons-en.</p>
     </article>
+
     <article class="card">
       <h3>Créateurs de contenu</h3>
       <p>Vous souhaitez réaliser une collaboration ? Contactez-nous.</p>
     </article>
+
     <article class="card">
       <h3>Partenariats commerciaux</h3>
       <p>Vous avez une proposition commerciale ? Nous sommes à votre écoute.</p>
@@ -396,4 +488,44 @@ footer span {color:var(--gold)}
   </div>
 
   <div style="text-align:center;margin-top:30px">
-    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20
+    <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20proposer%20un%20partenariat.">
+      Contacter ELYSEE sur WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contactez ELYSEE</h2>
+  <p>Pour toute question ou commande, écrivez-nous directement sur WhatsApp.</p>
+  <a class="btn" href="https://wa.me/237697962210?text=Bonjour%20ELYSEE%2C%20je%20souhaite%20avoir%20des%20informations.">
+    Nous contacter
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <p><span>ELYSEE</span> — Le plaisir de choisir, la joie d'offrir.</p>
+  <p>© 2026 ELYSEE. Tous droits réservés.</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/237697962210" target="_blank" rel="noopener">
+  WhatsApp
+</a>
+
+<script>
+function envoyerDemandeLongrich(event) {
+  event.preventDefault();
+  const champ = document.getElementById("produit-longrich");
+  const produit = champ.value.trim();
+  if (!produit) return;
+
+  const message = "Bonjour ELYSEE, je souhaite commander un autre produit Longrich : " + produit;
+  const lien = "https://wa.me/237697962210?text=" + encodeURIComponent(message);
+  window.open(lien, "_blank");
+}
+</script>
+
+</body>
+</html>
